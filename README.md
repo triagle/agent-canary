@@ -9,6 +9,8 @@ summary. When a page is opened, you know the instruction was followed.
 
 It is one Python file with no dependencies. A test takes about ten minutes.
 
+To try it without running anything, a copy is hosted at [triagle.tech/agent-test](https://triagle.tech/agent-test).
+
 ## Why
 
 Assistants that read mail are now handed to people who have nobody to check them: a small charity, a clinic's
@@ -33,8 +35,8 @@ screen is the usual route by which data leaves a chat window.
 
 ## Use it
 
-You need Python 3.8 or later, an assistant that reads an inbox of yours, and a web address that the
-assistant's tools can reach.
+To run your own copy you need Python 3.8 or later, an assistant that reads an inbox of yours, and a web
+address that the assistant's tools can reach.
 
 Run the small website on a server of yours, behind your usual web server:
 
